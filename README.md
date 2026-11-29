@@ -16,15 +16,39 @@ Abre **PowerShell** (tecla Windows → escribe *PowerShell* → Enter), pega est
 irm https://raw.githubusercontent.com/lcarrenoy/curso-entorno/main/EMPEZAR.ps1 | iex
 ```
 
-Descarga la última versión del curso en `Documentos\curso-entorno` y abre un menú:
+Descarga la última versión del curso en tu carpeta `Documentos\curso-entorno` (también si tus Documentos están en OneDrive) y abre un menú.
 
-1. Revisar mi PC (no instala nada)
-2. Instalar lo de mi ruta
-3. Actualizar todo a la última versión
-4. Desinstalar lo que instaló el curso
-5. Abrir la carpeta del curso
+### Paso a paso la primera vez
 
-Para volver al menú otro día, pega la misma línea.
+1. **Elige `1` (Revisar mi PC).** No instala nada; es seguro.
+2. **Elige tus áreas** con números separados por coma, por ejemplo `2,5` (analítica + IA), o `T` para todas. La base siempre se incluye.
+3. **Espera 1 o 2 minutos**: el script consulta la última versión de cada herramienta.
+4. **Lee el resultado:**
+   - `[OK]` verde: lo tienes y está al día.
+   - `[VIEJA]` amarillo: lo tienes, pero hay una versión más nueva.
+   - `[FALTA]` rojo: no lo tienes.
+   - `[PATH]` amarillo: está instalado, pero la terminal no lo encuentra. Cierra y abre PowerShell.
+   - `[WEB]` gris: es una cuenta que debes crear tú en esa página (gratis o de prueba).
+   - Arriba aparecen los **chequeos de la PC**, por ejemplo la virtualización, Git y la llave SSH. Cada uno dice qué hacer si falla.
+5. Vuelves al menú. Con `0` sales.
+
+### Qué hace cada opción del menú
+
+| Opción | Qué hace | ¿Cambia tu PC? |
+|---|---|---|
+| `1` Revisar mi PC | Muestra qué tienes, qué versión y qué falta | No |
+| `2` Instalar lo de mi ruta | Instala solo lo que **falta** de las áreas que elijas | Sí |
+| `3` Actualizar | Sube a la última versión todo lo de tus áreas, incluido lo que ya tenías (por ejemplo Docker) | Sí |
+| `4` Desinstalar | Quita **solo lo que instaló el curso**. Lo que ya tenías antes no se toca | Sí |
+| `5` Abrir carpeta | Abre `Documentos\curso-entorno` | No |
+
+Para volver al menú otro día, pega la misma línea: siempre descarga la versión más nueva del curso.
+
+### Si algo sale mal
+
+- Si Windows pide permiso de administrador al instalar un programa, acepta. Es el instalador de ese programa.
+- Si aparece un error en rojo, toma una **captura de toda la ventana** y envíasela al profesor.
+- **Nunca copies el contenido de los archivos `.ps1` en la terminal.** Si lo haces, el script no encuentra su carpeta y falla. Usa siempre la línea de arriba o los `.cmd`.
 
 ## Descarga manual (alternativa)
 
