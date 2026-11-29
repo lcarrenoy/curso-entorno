@@ -8,7 +8,25 @@ Funciona en Windows 10/11, en cualquier usuario y en cualquier carpeta. Los scri
 
 Necesita **winget**. Viene con Windows 11; en Windows 10 se instala "App Installer" desde Microsoft Store.
 
-## Descarga
+## Empieza aquí: un solo comando
+
+Abre **PowerShell** (tecla Windows → escribe *PowerShell* → Enter), pega esta línea y presiona Enter:
+
+```powershell
+irm https://raw.githubusercontent.com/lcarrenoy/curso-entorno/main/EMPEZAR.ps1 | iex
+```
+
+Descarga la última versión del curso en `Documentos\curso-entorno` y abre un menú:
+
+1. Revisar mi PC (no instala nada)
+2. Instalar lo de mi ruta
+3. Actualizar todo a la última versión
+4. Desinstalar lo que instaló el curso
+5. Abrir la carpeta del curso
+
+Para volver al menú otro día, pega la misma línea.
+
+## Descarga manual (alternativa)
 
 **[⬇ Descargar curso-entorno.zip](https://github.com/lcarrenoy/curso-entorno/releases/latest/download/curso-entorno.zip)** (siempre la última versión)
 
